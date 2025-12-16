@@ -1,0 +1,86 @@
+*{
+    font-size: 1.1rem;
+}
+.img{
+    background-image: url("./assets/10010.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.back-ground{
+    background-color: rgb(241, 28, 28);
+}
+.back-ground1:hover{
+    background-color: rgb(241, 28, 28);
+    transition: 0.5s linear;
+}
+.back-ground2:hover{
+    color: rgb(241, 28, 28);
+    
+}
+.coffee-h1{
+    font-size: 5rem;
+    padding-top: 100px;
+}
+.button-1{
+    background-color: rgb(241, 28, 28);
+    border: none;
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.button-2{
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.button-2:hover{
+    background-color: rgb(241, 28, 28);
+    color: aliceblue;
+    transition: 0.5s linear;
+}
+.coffo-buttons button{
+    border: none;
+    padding: 10px 13px;
+    border-radius: 3px;
+}
+.buttons-1{
+    color: rgb(109, 101, 101);
+}
+.buttons-1:hover{
+    background-color: rgb(241, 28, 28);
+    color: aliceblue;
+    transition: 0.5s linear;
+}
+.buttons-2{
+    background-color: rgb(241, 28, 28);
+    color: aliceblue;
+}
+.about-h1{
+    font-size: 2.9rem;
+}
+.our-h1{
+    text-align: center;
+}
+.hover:hover{
+    color: rgb(241, 28, 28);
+    transition: 0.5s linear;
+    cursor: pointer;
+}
+.background-color{
+    background-color: rgb(24, 23, 23);
+    color: aliceblue;
+}
+.background-red{
+    background-color: rgb(241, 28, 28);
+    color: aliceblue;
+}
+.background-red a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.background-red a:hover{
+    color: rgb(88, 85, 84);
+    transition: 0.2s linear;
+}
